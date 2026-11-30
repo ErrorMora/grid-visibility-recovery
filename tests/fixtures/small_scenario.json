@@ -1,0 +1,18 @@
+{
+  "cells": [
+    [
+      {"value": 12, "covered": true},
+      {"value": 28, "covered": false},
+      {"value": 31, "covered": true}
+    ],
+    [
+      {"value": 7, "covered": false},
+      {"value": 16, "covered": true},
+      {"value": 40, "covered": false}
+    ]
+  ],
+  "expected": {
+    "baseline": [[12, null, 31], [null, 16, null]],
+    "inspection": [[12, 28, 31], [7, 16, 40]]
+  }
+}
